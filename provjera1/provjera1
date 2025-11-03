@@ -1,0 +1,16 @@
+
+
+fun developersUsingAll(programeri: List<Programer>, lista: List<String>) : List<Programer>{
+        val listaSvih = List<String>()
+        for(programer in programeri){
+            for(programskiJezik in programer.skupProgramskihJezikaKojeProgramerKoristi){
+                for(jezik in lista){
+                    if(jezik!=programskiJezik)
+                    break
+                }
+            }
+        listaSvih.add(programer)
+        } 
+    }
+
+    
